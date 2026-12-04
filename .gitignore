@@ -1,0 +1,17 @@
+/target/
+
+# Local backup archives
+/backups/
+*.tar.zst
+*.manifest.toml
+
+# Runtime and local configuration
+.env
+*.local.toml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
